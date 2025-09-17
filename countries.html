@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Countries Array Tasks</title>
+</head>
+<body>
+  <h2>Countries Array Results</h2>
+
+  <div id="result1"></div>
+  <div id="result2"></div>
+  <div id="result3"></div>
+
+  <script>
+    const countries = ['Albania', 'Bolivia', 'Canada', 'Denmark', 'Ethiopia', 'Finland', 'Germany', 'Hungary', 'Ireland', 'Japan', 'Kenya' ]
+
+    const firstTen = countries.slice(0, 10);
+
+    const middleIndex = Math.floor(countries.length / 2);
+    let middleCountries;
+    if (countries.length % 2 === 0) {
+      middleCountries = [countries[middleIndex - 1], countries[middleIndex]];
+      console.log(middleCountries = [countries[middleIndex - 1], countries[middleIndex]]);
+      
+    } else {
+      middleCountries = [countries[middleIndex]];
+      console.log(middleCountries = [countries[middleIndex]]);
+      
+    }
+
+    let firstHalf, secondHalf;
+    if (countries.length % 2 === 0) {
+      firstHalf = countries.slice(0, middleIndex);
+      console.log(irstHalf = countries.slice(0, middleIndex));
+      
+      secondHalf = countries.slice(middleIndex);
+      console.log(secondHalf = countries.slice(middleIndex));
+      
+    } else {
+      firstHalf = countries.slice(0, middleIndex + 1);
+      console.log(firstHalf = countries.slice(0, middleIndex + 1));
+      
+      secondHalf = countries.slice(middleIndex + 1);
+      console.log(secondHalf = countries.slice(middleIndex + 1));
+      
+    }
+
+    document.getElementById("result1").innerHTML = `<p><b>First 10 countries:</b> ${firstTen.join(", ")}</p>`;
+    document.getElementById("result2").innerHTML = `<p><b>Middle Country(ies):</b> ${middleCountries.join(", ")}</p>`;
+    document.getElementById("result3").innerHTML = `<p><b>First Half:</b> ${firstHalf.join(", ")}<br><b>Second Half:</b> ${secondHalf.join(", ")}</p>`;
+  </script>
+</body>
+</html>
